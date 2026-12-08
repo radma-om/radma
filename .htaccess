@@ -56,6 +56,7 @@
   ExpiresByType image/webp "access plus 30 days"
   ExpiresByType image/gif "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
   ExpiresByType font/woff "access plus 30 days"
   ExpiresByType font/woff2 "access plus 30 days"
   # HTML must always revalidate so deployments show up immediately
